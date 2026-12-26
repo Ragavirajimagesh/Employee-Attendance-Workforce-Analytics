@@ -40,3 +40,21 @@ Leave records are excluded from this denominator. This starter version summarize
 3. Mark attendance on a few dates.
 4. Generate a monthly report.
 5. View department-wise analysis and export CSV.
+
+ ## 📸 Screenshots
+
+### 1. Main Menu
+![Main Menu](main_menu.jpg)
+
+### 2. Attendance Registration
+![Attendance Registration](attendence_registration.jpg)
+
+### 3. Monthly Attendance Report
+![Monthly Attendance](monthly_attendence.jpg)
+
+### 4. Department-wise Attendance Analysis
+![Department Attendance](department_attendence.jpg)
+
+### 5. Leave Management Report
+![Leave Report](leave_report.jpg)
+ 
